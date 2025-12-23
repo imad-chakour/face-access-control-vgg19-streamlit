@@ -1,0 +1,12 @@
+# Virtual env
+.venv/
+
+# ML models (VERY IMPORTANT)
+*.keras
+*.h5
+*.pt
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
